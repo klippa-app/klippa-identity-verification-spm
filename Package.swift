@@ -3,8 +3,8 @@
 
 import PackageDescription
 
-let version = "0.7.0"
-let checksum = "f4398abc249d56f4eee1315737a5024663ea118956081111aa5ffeaa68d3a59d"
+let version = "0.7.1"
+let checksum = "0f10b5e73edb5c97597c902045ef2685f776c4e72f9696f88b4ea07864ac76d1"
 
 let klippaIdentityVerificationXCFramework = Target.binaryTarget(
     name: "KlippaIdentityVerification",

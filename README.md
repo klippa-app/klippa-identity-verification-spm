@@ -37,7 +37,7 @@ Next you can follow https://developer.apple.com/documentation/xcode/adding-packa
 
 or you can add the following dependency to your Package.swift:
 
-`.package(url: "https://github.com/klippa-app/klippa-identity-verification-spm", from: "0.7.0")`
+`.package(url: "https://github.com/klippa-app/klippa-identity-verification-spm", from: "0.7.1")`
 
 The SDK supports iOS 15.0 and later. For the Info.plist keys, the NFC entitlement and how to start a session, see the [SDK documentation](https://custom-ocr.klippa.com/sdk/ios/identity_verification).
 
